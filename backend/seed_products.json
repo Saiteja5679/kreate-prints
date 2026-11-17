@@ -1,0 +1,479 @@
+[
+  {
+    "sku": "vc-std",
+    "category": "visiting-cards",
+    "name": "Standard Visiting Cards",
+    "description": "3.5\" × 2\" (8.9 × 5.1 cm) • 350 GSM Matte/Glossy",
+    "price": 200,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "vc-classic",
+    "category": "visiting-cards",
+    "name": "Classic Visiting Cards",
+    "description": "European 8.5 × 5.5 cm slim format",
+    "price": 230,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "vc-round",
+    "category": "visiting-cards",
+    "name": "Rounded Corner Visiting Cards",
+    "description": "Modern quarter-inch rounded edges",
+    "price": 250,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "vc-spotuv",
+    "category": "visiting-cards",
+    "name": "Spot UV Visiting Cards",
+    "description": "Raised gloss highlights over matte card",
+    "price": 620,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "vc-foil",
+    "category": "visiting-cards",
+    "name": "Raised Foil Visiting Cards",
+    "description": "Metallic Gold or Silver raised foil stamping",
+    "price": 750,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "vc-qr",
+    "category": "visiting-cards",
+    "name": "QR Code Visiting Cards",
+    "description": "Scannable Instagram/WhatsApp/Website QR",
+    "price": 280,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "vc-nontear",
+    "category": "visiting-cards",
+    "name": "Non-Tearable & Velvet Cards",
+    "description": "Waterproof synthetic & soft-touch velvet stocks",
+    "price": 450,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-mentee",
+    "category": "clothing",
+    "name": "Men's Cotton T-Shirts",
+    "description": "180 GSM 100% combed cotton • No MOQ",
+    "price": 450,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-polytee",
+    "category": "clothing",
+    "name": "Polyester T-Shirts (Dry-Fit)",
+    "description": "Breathable athletic & promotional jersey",
+    "price": 320,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-oversized",
+    "category": "clothing",
+    "name": "Oversized Drop-Shoulder T-Shirts",
+    "description": "240 GSM heavyweight French terry cotton",
+    "price": 649,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-menpolo",
+    "category": "clothing",
+    "name": "Men's Polo T-Shirts",
+    "description": "220 GSM pique cotton • Collar & 2-button placket",
+    "price": 615,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-prempolo",
+    "category": "clothing",
+    "name": "Premium Polo T-Shirts",
+    "description": "Mercerized cotton & Puma® / Scott® grades",
+    "price": 800,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-womenpolo",
+    "category": "clothing",
+    "name": "Women's Embroidered Polo T-Shirts",
+    "description": "Tailored women fit • 220 GSM cotton",
+    "price": 585,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-dressshirt",
+    "category": "clothing",
+    "name": "Men's Embroidered Dress Shirts",
+    "description": "Formal Oxford & Fil-a-Fil office shirts",
+    "price": 1050,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-cap",
+    "category": "clothing",
+    "name": "Embroidered Caps",
+    "description": "6-panel cotton twill cap with adjustable strap",
+    "price": 310,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-tote",
+    "category": "clothing",
+    "name": "Custom Cotton Tote Bags",
+    "description": "Heavyweight canvas & jute tote bags",
+    "price": 345,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cl-laptopbag",
+    "category": "clothing",
+    "name": "Embroidered Laptop Bags",
+    "description": "Executive & Harissons® Nemesis office backpacks",
+    "price": 1050,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "win-hoodie",
+    "category": "winterwear",
+    "name": "Customised Hoodies",
+    "description": "320 GSM fleece cotton • Kangaroo pocket",
+    "price": 1080,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "win-sleeveless",
+    "category": "winterwear",
+    "name": "Winter Jacket - Sleeveless",
+    "description": "Quilted sleeveless vest with chest logo",
+    "price": 1190,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "win-fleece",
+    "category": "winterwear",
+    "name": "Fleece Jackets",
+    "description": "Warm brushed anti-pill polar fleece",
+    "price": 1280,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "win-puffer",
+    "category": "winterwear",
+    "name": "Men's Puffer Jacket",
+    "description": "Insulated water-resistant winter puffer",
+    "price": 2450,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-flyer",
+    "category": "signs-marketing",
+    "name": "Flyers & Pamphlets",
+    "description": "A4 / A5 170 GSM glossy art paper flyers",
+    "price": 170,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-brochure",
+    "category": "signs-marketing",
+    "name": "Tri-Fold & Bi-Fold Brochures",
+    "description": "Creased 170 GSM / 250 GSM marketing brochures",
+    "price": 470,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-poster",
+    "category": "signs-marketing",
+    "name": "Custom & Bulk Posters",
+    "description": "A3 / A2 / Large format glossy wall posters",
+    "price": 160,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-banner",
+    "category": "signs-marketing",
+    "name": "Flex Banners & Vinyl Hoardings",
+    "description": "Weatherproof outdoor star flex with eyelets",
+    "price": 245,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-standee",
+    "category": "signs-marketing",
+    "name": "Roll-Up Standees (6×3 ft)",
+    "description": "Aluminium retractable stand + star flex print",
+    "price": 1800,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-led",
+    "category": "signs-marketing",
+    "name": "LED Translite Sign Boards",
+    "description": "Backlit glowing shop & menu display board",
+    "price": 1900,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-booklet",
+    "category": "signs-marketing",
+    "name": "Booklets & Product Catalogs",
+    "description": "Saddle-stitched or perfect bound booklets",
+    "price": 180,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sg-folder",
+    "category": "signs-marketing",
+    "name": "Presentation Folders",
+    "description": "350 GSM pocket folder with visiting card slit",
+    "price": 560,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "st-letterhead",
+    "category": "stationery",
+    "name": "Company Letterheads",
+    "description": "A4 100 GSM Executive Bond / Sunshine paper",
+    "price": 230,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "st-idcard",
+    "category": "stationery",
+    "name": "ID Cards & Custom Lanyards",
+    "description": "PVC smart ID cards + satin printed lanyards",
+    "price": 740,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "st-billbook",
+    "category": "stationery",
+    "name": "Bill Books & Invoice Books",
+    "description": "Carbonless NCR duplicate/triplicate books",
+    "price": 650,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "st-mousepad",
+    "category": "stationery",
+    "name": "Custom Mouse Pads",
+    "description": "3mm anti-slip rubber base • Full color print",
+    "price": 320,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "st-writingpad",
+    "category": "stationery",
+    "name": "Custom Writing Pads",
+    "description": "A5 / A4 glued top pads with company header",
+    "price": 875,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cd-desk",
+    "category": "calendars-diaries",
+    "name": "Desk Calendars",
+    "description": "13-sheet wiro bound tent desk calendar",
+    "price": 270,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cd-wall",
+    "category": "calendars-diaries",
+    "name": "Wall Calendars",
+    "description": "A3 / 4-sheeter wall calendar with wiro hanger",
+    "price": 360,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cd-diarypen",
+    "category": "calendars-diaries",
+    "name": "Diary With Pen Holder",
+    "description": "Leatherette cover with engraved name/logo",
+    "price": 349,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cd-a5diary",
+    "category": "calendars-diaries",
+    "name": "Personalised A5 Diary",
+    "description": "Hardbound / Magnetic lock A5 executive diary",
+    "price": 353,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "cd-notebook",
+    "category": "calendars-diaries",
+    "name": "Personalised Notebooks & Books",
+    "description": "Custom A4 / A5 spiral or perfect bound books",
+    "price": 279,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sp-selfink",
+    "category": "stamps",
+    "name": "Self Inking Stamps",
+    "description": "Pre-inked 5,000+ impressions • Built-in ink pad",
+    "price": 320,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "sp-rubber",
+    "category": "stamps",
+    "name": "Basic Rubber Stamps",
+    "description": "Classic handle stamp for round or rectangular seals",
+    "price": 180,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-sheet",
+    "category": "labels-packaging",
+    "name": "Sheet Stickers",
+    "description": "Kiss-cut paper & waterproof vinyl sticker sheets",
+    "price": 190,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-shape",
+    "category": "labels-packaging",
+    "name": "Custom Shape Stickers",
+    "description": "Precision die-cut to your exact logo shape",
+    "price": 190,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-singles",
+    "category": "labels-packaging",
+    "name": "Sticker Singles",
+    "description": "Individual die-cut brand & laptop stickers",
+    "price": 240,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-uv",
+    "category": "labels-packaging",
+    "name": "UV Ink Transfer Stickers",
+    "description": "No-background raised UV DTF stickers for bottles/glass",
+    "price": 460,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-paperbag",
+    "category": "labels-packaging",
+    "name": "Custom Paper Bags",
+    "description": "Kraft & laminated retail shopping bags with rope handles",
+    "price": 480,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-tuckbox",
+    "category": "labels-packaging",
+    "name": "Tuck Top Mailer Boxes",
+    "description": "Custom printed corrugated & duplex product boxes",
+    "price": 250,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "lp-hangtag",
+    "category": "labels-packaging",
+    "name": "Apparel Hang Tags",
+    "description": "350 GSM punched clothing tags for T-shirt brands",
+    "price": 175,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "mg-mug",
+    "category": "mugs-gifts",
+    "name": "Personalised Ceramic Mugs",
+    "description": "325ml AAA+ ceramic mug • Microwave safe",
+    "price": 320,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "mg-bottle",
+    "category": "mugs-gifts",
+    "name": "Custom Water Bottles",
+    "description": "Stainless steel vacuum & temperature display flasks",
+    "price": 490,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "mg-album",
+    "category": "mugs-gifts",
+    "name": "Layflat Photo Albums",
+    "description": "20-page hardcover layflat photo book",
+    "price": 715,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "mg-frame",
+    "category": "mugs-gifts",
+    "name": "Photo With Frame & Canvas",
+    "description": "A4/A3 framed prints & stretched gallery canvas",
+    "price": 310,
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "sku": "mg-kit",
+    "category": "mugs-gifts",
+    "name": "Employee Welcome Kit Hamper",
+    "description": "Polo T-Shirt + Steel Bottle + Mug + Diary + Pen in gift box",
+    "price": 1490,
+    "currency": "INR",
+    "active": true
+  }
+]
